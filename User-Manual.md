@@ -10,4 +10,29 @@
 
 # Use Instructions
 
+## 1. Login 
+* To start, click the "Login with UCLA Gmail" on the bottom center of the home page.
+[unverified home page]
+* You will be prompted to sign up with Google; you must use a UCLA Gmail or you will receive a login error.
+[google login page]
+[login error]
+* Upon successful login, you will be redirected to the home page which will display "Verified! Start moving by navigating to the other pages." and show the other pages in the navbar. 
+[verified home page] 
 
+## 2. Submit Rideshare Entry
+* Navigate to the "Submit Ride" page via the navbar to submit a rideshare entry. This is required if you wish to receive matches by email, but optional if you wish to search for matches manually. 
+* Fill out the form with your earliest and latest acceptable departure times, your desired start location and destination, contact info, and optionally the max number of people you're willing to rideshare with. 
+* When you are finished filling out the form, use the "Submit" button to submit the form. 
+* Please note that each user is only allowed one active submission. New submissions will overwrite old submissions. 
+[rideshare submit page]
+
+## 3. Receive Matched Email
+If you submitted a rideshare form, the matching algorithm will match you with users who are traveling from the same location to the same destination within your acceptable departure timeframe. You will receive emails with each match found so you can reach out to coordinate ride sharing!
+[match email]
+
+## 4. Manual Search 
+* If you instead wish to search for matches manually, navigate to the "Ridershares" page via the navbar. 
+* By default, it will display all matches, but you can filter based on your desired Source and Destination as well as filtering based on early or late departure times. 
+* Changing any filtering / sorting criteria will automatically update the table
+* Click the "Reset Filters / Sort" button to reset criteria to their default values which will display all entries. 
+[ridesharers page] 
