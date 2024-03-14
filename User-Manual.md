@@ -28,7 +28,7 @@
 
 ## 3. Receive Matched Email
 If you submitted a rideshare form, the matching algorithm will match you with users who are traveling from the same location to the same destination within your acceptable departure timeframe. You will receive emails with each match found so you can reach out to coordinate ride sharing!
-[match email]
+![match email](https://media.discordapp.net/attachments/1204958185245515806/1217933820464992437/Screenshot_2024-03-14_at_1.34.06_PM.png?ex=6605d442&is=65f35f42&hm=2c387ae698aebe26b72eaf41b51ac04bae9acc265973705c9543b3a0c74df063&=&format=webp&quality=lossless&width=1410&height=434)
 
 ## 4. Manual Search 
 * If you instead wish to search for matches manually, navigate to the "Ridershares" page via the navbar. 
