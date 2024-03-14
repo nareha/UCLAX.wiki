@@ -14,7 +14,7 @@
 * To start, click the "Login with UCLA Gmail" on the bottom center of the home page.
 ![unverified home page](https://i.imgur.com/YNRmyAw.png) 
 * You will be prompted to sign up with Google; you must use a UCLA Gmail or you will receive a login error.
-!google login page](https://i.imgur.com/On4X4hS.png)
+![google login page](https://i.imgur.com/On4X4hS.png)
 ![login error](https://i.imgur.com/d5zdmoL.png)
 * Upon successful login, you will be redirected to the home page which will display "Verified! Start moving by navigating to the other pages." and show the other pages in the navbar. 
 ![verified home page](https://i.imgur.com/6C7dS29.png) 
