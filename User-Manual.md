@@ -9,7 +9,7 @@
 * * `npm start`
 
 # Amazon SES Setup
-Login or create an AWS Root User [here](https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fportal.aws.amazon.com%2Fbilling%2Fsignup%2Fresume&client_id=signup&code_challenge_method=SHA-256&code_challenge=jLGTZqeXCCMvg7WhOhNME19O-DrKK7hIZOxNL7vPtqM). Then create an AWS SES Project [here](https://aws.amazon.com/ses/). Then, visit the [Identities Page](https://us-east-2.console.aws.amazon.com/ses/home?region=us-east-2#/identities), and verify all user emails for users you would like to be able to use the UC LAX app.
+Login or create an AWS Root User [here](https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fportal.aws.amazon.com%2Fbilling%2Fsignup%2Fresume&client_id=signup&code_challenge_method=SHA-256&code_challenge=jLGTZqeXCCMvg7WhOhNME19O-DrKK7hIZOxNL7vPtqM). Then create an AWS SES Project [here](https://aws.amazon.com/ses/). Then, visit the [Identities Page](https://us-east-2.console.aws.amazon.com/ses/home?region=us-east-2#/identities), and verify all user emails for users you would like to be able to use the UC LAX app. Next, in order to get credentials for your AWS SDK, folllow this [tutorial](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-shared.html)
 # Use Instructions
 
 ## 1. Login 
