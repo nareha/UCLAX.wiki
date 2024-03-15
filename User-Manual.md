@@ -1,14 +1,12 @@
 # Installation
-To install our application, first clone the directory: `git clone https://github.com/nareha/UCLAX`. Then complete the Amazon SES Setup section and React Oauth 2 Setup section to modify the project code, before completing the remaining steps below.
-To deploy this application, you can do so locally by:
-1. Cloning the repository
-2. Entering the /frontend directory
-3. Running `npm install` to install the necessary dependencies
-4. Running `npm start` to start the frontend React application
-5. Entering the /backend directory in a new terminal
-6. Running `npm install` to install the necessary dependencies
-7. Compiling the TypeScript code by running `tsc` or `tsc -w` to watch for changes
-8. Running `npm start` to start the backend Node.js server
+To install our application, first clone the directory: `git clone https://github.com/nareha/UCLAX`. Then complete the Amazon SES Setup section and React Oauth 2 Setup section to modify the project code. Then, do the following steps:
+1. Enter the /frontend directory
+2. Run `npm install` to install the necessary dependencies
+3. Run `npm start` to start the frontend React application
+4. Enter the /backend directory in a new terminal
+5. Run `npm install` to install the necessary dependencies
+6. Compile the TypeScript code by running `tsc` or `tsc -w` to watch for changes
+7. Run `npm start` to start the backend Node.js server
 
 # Amazon SES Setup
 Login or create an AWS Root User [here](https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fportal.aws.amazon.com%2Fbilling%2Fsignup%2Fresume&client_id=signup&code_challenge_method=SHA-256&code_challenge=jLGTZqeXCCMvg7WhOhNME19O-DrKK7hIZOxNL7vPtqM). Then create an AWS SES Project [here](https://aws.amazon.com/ses/). Then visit the [Identities Page](https://us-east-2.console.aws.amazon.com/ses/home?region=us-east-2#/identities), and verify all user emails for users you would like to be able to use the UC LAX app. Next, in order to get credentials for your AWS SDK, folllow this [tutorial](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/loading-node-credentials-shared.html). Visit the IAM Identity Center in AWS, and on the right side, in the Settings Summary Tab, visit the AWS access portal URL. At this URL, login with your IAM user credentials. Once logged in, click the dropdown on the account, and then visit the Access keys link. Here, you will get the values of AWS access key ID, AWS secret access key, and AWS Session Token. You can paste these values into line 34-36 of [SubmissionPage.tsx](https://github.com/nareha/UCLAX/blob/main/frontend/src/components/SubmissionPage/SubmissionPage.tsx). These credentials expire every few hours based on your AWS IAM credential settings, so you will need to re-retrieve new credentials each time after they expire.
