@@ -5,8 +5,7 @@ To install our application, first clone the directory: `git clone https://github
 3. Run `npm start` to start the frontend React application
 4. Enter the /backend directory in a new terminal
 5. Run `npm install` to install the necessary dependencies
-6. Compile the TypeScript code by running `tsc` or `tsc -w` to watch for changes
-7. Run `npm start` to start the backend Node.js server
+6. Run `npx ts-node src/index.ts` to start the backend
 8. Visit the web app by going to `http://localhost:3000/`
 
 # Amazon SES Setup
