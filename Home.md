@@ -1,1 +1,1 @@
-Welcome to the UCLAX wiki!
+Welcome to the UC LAX Wiki!
