@@ -9,7 +9,7 @@
 * * `npm start`
 
 # Amazon SES Setup
-If you don't have an existing AWS account, create one [here](https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fportal.aws.amazon.com%2Fbilling%2Fsignup%2Fresume&client_id=signup&code_challenge_method=SHA-256&code_challenge=jLGTZqeXCCMvg7WhOhNME19O-DrKK7hIZOxNL7vPtqM).
+Login or create an AWS Root User [here](https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fportal.aws.amazon.com%2Fbilling%2Fsignup%2Fresume&client_id=signup&code_challenge_method=SHA-256&code_challenge=jLGTZqeXCCMvg7WhOhNME19O-DrKK7hIZOxNL7vPtqM).
 # Use Instructions
 
 ## 1. Login 
