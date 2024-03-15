@@ -1,5 +1,5 @@
 # Installation
-* To install our application, first clone the directory: `git clone https://github.com/nareha/UCLAX`. Then complete the Amazon SES Setup section and React Oauth 2 Setup section to modify the code, before completing the remaining installation steps below.
+* To install our application, first clone the directory: `git clone https://github.com/nareha/UCLAX`. Then complete the Amazon SES Setup section and React Oauth 2 Setup section to modify the project code, before completing the remaining installation steps below.
 * In the backend folder, run the following: 
 * * `npm install`
 * * `npm run`
